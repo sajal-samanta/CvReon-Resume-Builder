@@ -11,7 +11,7 @@
 
 **AI-Powered Professional Resume Builder | 6+ ATS-Friendly Templates | Free Forever**
 
-[Live Demo](https://cvreon.vercel.app) · [Report Bug](https://github.com/Amyx000/cvreon-resume-builder/issues) · [Request Feature](https://github.com/Amyx000/cvreon-resume-builder/issues)
+[Live Demo](https://sajalsamantacvreon.netlify.app/) · [Report Bug](https://github.com/sajal-samanta/CvReon-Resume-Builder) · [Request Feature](https://github.com/sajal-samanta/CvReon-Resume-Builder)
 
 ![CvReon Hero](https://via.placeholder.com/1200x600/4361ee/ffffff?text=CvReon+Resume+Builder)
 
@@ -28,14 +28,12 @@
 
 ## 🚀 Quick Start
 
-### **One-Click Deploy**
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Amyx000/cvreon-resume-builder)
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/Amyx000/cvreon-resume-builder)
+
 
 ### **Local Development**
 ```bash
 # Clone the repository
-git clone https://github.com/Amyx000/cvreon-resume-builder.git
+git clone https://github.com/sajal-samanta/cvreon-resume-builder.git
 
 # Navigate to project directory
 cd cvreon-resume-builder
@@ -336,10 +334,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/sajalsamanta)
 
 ### **Project Links**
-- **GitHub Repository:** [https://github.com/Amyx000/cvreon-resume-builder](https://github.com/Amyx000/cvreon-resume-builder)
-- **Live Demo:** [https://cvreon.vercel.app](https://cvreon.vercel.app)
-- **Issue Tracker:** [https://github.com/Amyx000/cvreon-resume-builder/issues](https://github.com/Amyx000/cvreon-resume-builder/issues)
-- **Wiki:** [https://github.com/Amyx000/cvreon-resume-builder/wiki](https://github.com/Amyx000/cvreon-resume-builder/wiki)
+- **GitHub Repository:** [https://github.com/sajal-samanta/CvReon-Resume-Builder](https://github.com/sajal-samanta/CvReon-Resume-Builder)
+- **Live Demo:** [https://sajalsamantacvreon.netlify.app/](https://sajalsamantacvreon.netlify.app/)
+- **Issue Tracker:** [https://github.com/sajal-samanta/Cvreon-Resume-Builder/issues](https://github.com/sajal-samanta/Cvreon-Resume-Builder/issues)
+- **Wiki:** [https://github.com/sajal-samanta/Cvreon-Resume-Builder/wiki](https://github.com/sajal-samanta/Cvreon-Resume-Builder/wiki)
 
 ### **Support**
 - ⭐ **Star this repo** if you find it helpful
@@ -353,9 +351,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### **Made with ❤️ for the Developer Community**
 
-[![Forks](https://img.shields.io/github/forks/Amyx000/cvreon-resume-builder?style=social)](https://github.com/Amyx000/cvreon-resume-builder/fork)
-[![Stars](https://img.shields.io/github/stars/Amyx000/cvreon-resume-builder?style=social)](https://github.com/Amyx000/cvreon-resume-builder/stargazers)
-[![Watchers](https://img.shields.io/github/watchers/Amyx000/cvreon-resume-builder?style=social)](https://github.com/Amyx000/cvreon-resume-builder/watchers)
+[![Forks](https://img.shields.io/github/forks/sajal-samanta/Cvreon-Resume-Builderr?style=social)](https://github.com/sajal-samanta/Cvreon-Resume-Builder/fork)
+[![Stars](https://img.shields.io/github/stars/sajal-samanta/Cvreon-Resume-Builder?style=social)](https://github.com/sajal-samanta/Cvreon-Resume-Builder/stargazers)
+[![Watchers](https://img.shields.io/github/watchers/sajal-samanta/Cvreon-Resume-Builder?style=social)](https://github.com/sajal-samanta/Cvreon-Resume-Builder/watchers)
 
 **Transform your career with one click** ✨
 
@@ -365,12 +363,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📊 Project Statistics
 
-![GitHub Repo stars](https://img.shields.io/github/stars/Amyx000/cvreon-resume-builder?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/Amyx000/cvreon-resume-builder?style=for-the-badge)
-![GitHub issues](https://img.shields.io/github/issues/Amyx000/cvreon-resume-builder?style=for-the-badge)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/Amyx000/cvreon-resume-builder?style=for-the-badge)
-![GitHub contributors](https://img.shields.io/github/contributors/Amyx000/cvreon-resume-builder?style=for-the-badge)
-![GitHub last commit](https://img.shields.io/github/last-commit/Amyx000/cvreon-resume-builder?style=for-the-badge)
+![GitHub Repo stars](https://img.shields.io/github/stars/sajal-samanta/Cvreon-Resume-Builder?style=for-the-badge)
+![GitHub forks](https://img.shields.io/github/forks/sajal-samanta/Cvreon-Resume-Builder?style=for-the-badge)
+![GitHub issues](https://img.shields.io/github/issues/sajal-samanta/Cvreon-Resume-Builder?style=for-the-badge)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/sajal-samanta/Cvreon-Resume-Builder?style=for-the-badge)
+![GitHub contributors](https://img.shields.io/github/contributors/sajal-samanta/Cvreon-Resume-Builder?style=for-the-badge)
+![GitHub last commit](https://img.shields.io/github/last-commit/sajal-samanta/Cvreon-Resume-Builder?style=for-the-badge)
 
 ## 🏆 Featured Badges
 
