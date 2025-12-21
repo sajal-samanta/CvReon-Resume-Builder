@@ -306,11 +306,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🙏 Acknowledgments
 
-### **Special Thanks To**
-- **ReactPlay Team** - For organizing Hack-R-Play Hackathon
-- **NHost** - For sponsoring and providing backend services
-- **Open Source Community** - For amazing libraries and tools
-- **Contributors** - Everyone who helped improve this project
 
 ### **Built With**
 - [React Icons](https://react-icons.github.io/react-icons/)
@@ -336,8 +331,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ### **Project Links**
 - **GitHub Repository:** [https://github.com/sajal-samanta/CvReon-Resume-Builder](https://github.com/sajal-samanta/CvReon-Resume-Builder)
 - **Live Demo:** [https://sajalsamantacvreon.netlify.app/](https://sajalsamantacvreon.netlify.app/)
-- **Issue Tracker:** [https://github.com/sajal-samanta/Cvreon-Resume-Builder/issues](https://github.com/sajal-samanta/Cvreon-Resume-Builder/issues)
-- **Wiki:** [https://github.com/sajal-samanta/Cvreon-Resume-Builder/wiki](https://github.com/sajal-samanta/Cvreon-Resume-Builder/wiki)
+- **Issue Tracker:** [https://github.com/sajal-samanta/CvReon-Resume-Builder/issues](https://github.com/sajal-samanta/CvReon-Resume-Builder/issues)
+- **Wiki:** [https://github.com/sajal-samanta/CvReon-Resume-Builder/wiki](https://github.com/sajal-samanta/CvReon-Resume-Builder/wiki)
 
 ### **Support**
 - ⭐ **Star this repo** if you find it helpful
@@ -351,9 +346,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### **Made with ❤️ for the Developer Community**
 
-[![Forks](https://img.shields.io/github/forks/sajal-samanta/Cvreon-Resume-Builderr?style=social)](https://github.com/sajal-samanta/Cvreon-Resume-Builder/fork)
-[![Stars](https://img.shields.io/github/stars/sajal-samanta/Cvreon-Resume-Builder?style=social)](https://github.com/sajal-samanta/Cvreon-Resume-Builder/stargazers)
-[![Watchers](https://img.shields.io/github/watchers/sajal-samanta/Cvreon-Resume-Builder?style=social)](https://github.com/sajal-samanta/Cvreon-Resume-Builder/watchers)
+[![Forks](https://img.shields.io/github/forks/sajal-samanta/CvReon-Resume-Builderr?style=social)](https://github.com/sajal-samanta/CvReon-Resume-Builder/fork)
+[![Stars](https://img.shields.io/github/stars/sajal-samanta/CvReon-Resume-Builder?style=social)](https://github.com/sajal-samanta/CvReon-Resume-Builder/stargazers)
+[![Watchers](https://img.shields.io/github/watchers/sajal-samanta/CvReon-Resume-Builder?style=social)](https://github.com/sajal-samanta/CvReon-Resume-Builder/watchers)
 
 **Transform your career with one click** ✨
 
@@ -364,11 +359,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📊 Project Statistics
 
 ![GitHub Repo stars](https://img.shields.io/github/stars/sajal-samanta/Cvreon-Resume-Builder?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/sajal-samanta/Cvreon-Resume-Builder?style=for-the-badge)
-![GitHub issues](https://img.shields.io/github/issues/sajal-samanta/Cvreon-Resume-Builder?style=for-the-badge)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/sajal-samanta/Cvreon-Resume-Builder?style=for-the-badge)
-![GitHub contributors](https://img.shields.io/github/contributors/sajal-samanta/Cvreon-Resume-Builder?style=for-the-badge)
-![GitHub last commit](https://img.shields.io/github/last-commit/sajal-samanta/Cvreon-Resume-Builder?style=for-the-badge)
+![GitHub forks](https://img.shields.io/github/forks/sajal-samanta/CvReon-Resume-Builder?style=for-the-badge)
+![GitHub issues](https://img.shields.io/github/issues/sajal-samanta/CvReon-Resume-Builder?style=for-the-badge)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/sajal-samanta/CvReon-Resume-Builder?style=for-the-badge)
+![GitHub contributors](https://img.shields.io/github/contributors/sajal-samanta/CvReon-Resume-Builder?style=for-the-badge)
+![GitHub last commit](https://img.shields.io/github/last-commit/sajal-samanta/CvReon-Resume-Builder?style=for-the-badge)
 
 ## 🏆 Featured Badges
 
