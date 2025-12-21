@@ -7,7 +7,6 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
-![Hackathon](https://img.shields.io/badge/Hackathon-Hack--R--Play-blueviolet?style=for-the-badge)
 
 **AI-Powered Professional Resume Builder | 6+ ATS-Friendly Templates | Free Forever**
 
@@ -33,7 +32,7 @@
 ### **Local Development**
 ```bash
 # Clone the repository
-git clone https://github.com/sajal-samanta/cvreon-resume-builder.git
+git clone https://github.com/sajal-samanta/cvReon-resume-builder.git
 
 # Navigate to project directory
 cd cvreon-resume-builder
