@@ -1,0 +1,346 @@
+/* ATS Friendly Resume Template - Exact like the example */
+
+.ats-container {
+    width: 21cm;
+    min-height: 29.7cm;
+    margin: 0 auto;
+    padding: 2cm;
+    background: white;
+    color: #333;
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    font-size: 11pt;
+    line-height: 1.3;
+}
+
+/* Header Section */
+.ats-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #333;
+}
+
+.ats-name {
+    font-size: 24pt;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+.ats-title {
+    font-size: 14pt;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+    color: #555;
+}
+
+.ats-contact {
+    font-size: 10pt;
+    color: #666;
+    line-height: 1.4;
+}
+
+.ats-contact span {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+/* Section Styles */
+.ats-section {
+    margin-bottom: 1.2rem;
+    page-break-inside: avoid;
+}
+
+.section-title {
+    font-size: 12pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding-bottom: 0.3rem;
+    margin-bottom: 0.8rem;
+    border-bottom: 2px solid;
+}
+
+.section-content {
+    font-size: 11pt;
+    line-height: 1.4;
+}
+
+.section-content p {
+    margin: 0;
+    text-align: justify;
+}
+
+/* Experience Section */
+.experience-list {
+    margin-left: 0;
+}
+
+.experience-item {
+    margin-bottom: 1rem;
+    page-break-inside: avoid;
+}
+
+.exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.2rem;
+}
+
+.exp-position {
+    font-size: 12pt;
+    font-weight: 700;
+    color: #333;
+}
+
+.exp-company {
+    font-size: 11pt;
+    font-weight: 600;
+    color: #555;
+}
+
+.exp-duration {
+    font-size: 10pt;
+    font-style: italic;
+    margin-bottom: 0.5rem;
+}
+
+.exp-description {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.exp-description li {
+    margin-bottom: 0.3rem;
+    font-size: 10.5pt;
+    line-height: 1.4;
+}
+
+/* Education Section */
+.education-list {
+    margin-left: 0;
+}
+
+.education-item {
+    margin-bottom: 0.8rem;
+    page-break-inside: avoid;
+}
+
+.edu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.2rem;
+}
+
+.edu-degree {
+    font-size: 12pt;
+    font-weight: 700;
+    color: #333;
+}
+
+.edu-university {
+    font-size: 11pt;
+    font-weight: 600;
+    color: #555;
+}
+
+.edu-details {
+    font-size: 10pt;
+    color: #666;
+}
+
+/* Skills Section */
+.skills-list ul {
+    margin: 0;
+    padding-left: 1.2rem;
+    columns: 2;
+    column-gap: 2rem;
+}
+
+.skills-list li {
+    margin-bottom: 0.3rem;
+    font-size: 10.5pt;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+/* Certifications Section */
+.certifications-list ul {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.certifications-list li {
+    margin-bottom: 0.3rem;
+    font-size: 10.5pt;
+}
+
+/* Projects Section */
+.projects-list {
+    margin-left: 0;
+}
+
+.project-item {
+    margin-bottom: 0.8rem;
+    page-break-inside: avoid;
+}
+
+.project-name {
+    font-size: 11pt;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.2rem;
+}
+
+.project-tech {
+    font-size: 10pt;
+    font-style: italic;
+    margin-bottom: 0.3rem;
+}
+
+.project-description {
+    font-size: 10pt;
+    color: #555;
+    line-height: 1.4;
+    margin-left: 1rem;
+}
+
+/* Interests Section */
+.interests-list ul {
+    margin: 0;
+    padding-left: 1.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.interests-list li {
+    font-size: 10.5pt;
+    list-style-type: none;
+    background: #f5f5f5;
+    padding: 0.2rem 0.8rem;
+    border-radius: 3px;
+}
+
+/* Print Styles */
+@media print {
+    .ats-container {
+        margin: 0;
+        padding: 1.5cm;
+        width: 100%;
+        box-shadow: none;
+    }
+    
+    .noprint {
+        display: none !important;
+    }
+    
+    body {
+        background: white !important;
+    }
+    
+    /* Ensure proper page breaks */
+    .ats-section {
+        page-break-inside: avoid;
+    }
+    
+    .experience-item,
+    .education-item,
+    .project-item {
+        page-break-inside: avoid;
+    }
+    
+    .skills-list ul {
+        columns: 2 !important;
+    }
+}
+
+/* Responsive */
+@media screen and (max-width: 1200px) {
+    .ats-container {
+        width: 100%;
+        padding: 2rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .ats-container {
+        padding: 1rem;
+    }
+    
+    .ats-name {
+        font-size: 20pt;
+    }
+    
+    .ats-title {
+        font-size: 12pt;
+    }
+    
+    .ats-contact {
+        font-size: 9pt;
+    }
+    
+    .exp-header,
+    .edu-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.2rem;
+    }
+    
+    .skills-list ul {
+        columns: 1;
+    }
+}
+
+/* Non-print action buttons */
+.noprint {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.9);
+    padding: 15px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    border: 2px solid #4361ee;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.noprint button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: white;
+}
+
+.noprint button:hover {
+    transform: translateY(-2px);
+}
+
+/* Ensure clean ATS parsing */
+* {
+    font-family: Arial, sans-serif !important;
+}
+
+/* Remove any decorations that might confuse ATS */
+a {
+    color: #333;
+    text-decoration: none;
+}
+
+/* Clean bullet points */
+ul, ol {
+    list-style-position: outside;
+}
+
+/* Ensure proper spacing for ATS */
+p, li {
+    margin-bottom: 0.3rem;
+}
